@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube UA Search Guard",
+  "version": "0.1.0",
+  "description": "Blocks YouTube/YouTube Kids search results that do not look Ukrainian when query asks for Ukrainian language.",
+  "content_scripts": [
+    {
+      "matches": [
+        "*://www.youtube.com/*",
+        "*://m.youtube.com/*",
+        "*://www.youtubekids.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
